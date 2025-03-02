@@ -53,7 +53,7 @@ Para el manejo de estilos (colores, grosores, etc.), se adoptará el estándar *
 
 ## 7. Futuras Mejoras y Optimización
 En futuras versiones, se considerarán mejoras en:
-- **Optimización del rendimiento**: Evaluación del uso de formatos alternativos a GeoJSON como **FlatGeobuf** o **Geoparquet** para mejorar la eficiencia de carga.
+- **Optimización del rendimiento**: Evaluación del uso de formatos alternativos a GeoJSON como **FlatGeobuf**, **Geoparquet** o **Geo-Arrow** para mejorar la eficiencia de carga.
 - **Análisis espacial en el cliente**: Implementación de herramientas avanzadas como overlays, cálculos de buffers, análisis de intersecciones, etc.
 - **Seguridad avanzada**: Implementación de autenticación si se requiere en el futuro.
 - **Indexación de proyectos**: Aunque inicialmente no se generarán índices, se podría considerar una futura implementación de un catálogo de proyectos.
